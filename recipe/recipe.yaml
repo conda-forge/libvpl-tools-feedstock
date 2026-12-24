@@ -1,5 +1,5 @@
 context:
-  version: "1.6.0"
+  version: "1.7.0"
 
 package:
   name: libvpl-tools
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/intel/libvpl-tools/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 3f8e86ff6f7264a4f5bfa396ba3e4700a6cbd1e69840e33ee0838872dcf9e1e6
+  sha256: a9ca3bf538fff7db28e1bad75befea502216e1985ed1f834ebdc9c761fb450f7
 
 build:
   skip:
